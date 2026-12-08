@@ -1,2 +1,2 @@
 # Machine-Learning-Projects
-My Machine Learning projects, where I share what I'm learning, building, and exploring along my Data Science journey.
+Welcome to my Machine Learning portfolio—a curated collection of end-to-end data science projects spanning exploratory data analysis, feature engineering, predictive modeling, and model evaluation. Each repository folder documents the complete workflow from raw data cleaning and visual diagnostics to benchmarking algorithms and exporting production-ready artifacts using Python, Pandas, Seaborn, and Scikit-learn
